@@ -1,40 +1,23 @@
-<h1 align="center"> GCAH - Gestor de equipes de Cuidado e Assistência Hospitalar </h1>
+# GCAH
 
-<p align="center">
-Projeto UC: Usabilidade, Desenvolvimento Web, Mobile e Jogos 3º Período - UNA Contagem
-</p>
+Protótipo para a passagem de plantão de uma equipe de enfermagem. A proposta é que a coordenação consiga distribuir o trabalho por turno e que cada profissional encontre as atividades atribuídas à sua função.
 
-<p align="center">
-  <a href="#-tecnologias">Tecnologias</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#-gcah">GCAH</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#-usuários">Usuários</a>&nbsp;&nbsp;&nbsp;|&nbsp;&nbsp;&nbsp;
-  <a href="#memo-licença">Licença</a>
-</p>
+Projeto do 3º período da Una Contagem, desenvolvido na unidade curricular de Usabilidade, Desenvolvimento Web, Mobile e Jogos.
 
-<p align="center">
-  <img alt="License" src="./imagem/GCAH01.png"  width="400" height="400">
-</p>
+<img src="imagem/GCAH01.png" width="220" alt="Identidade visual do GCAH">
 
-## 🚀 Tecnologias
+## Conhecer o protótipo
 
-Esse projeto foi desenvolvido com as seguintes tecnologias:
+```sh
+git clone https://github.com/LucasMKS/Projeto-GCAH.git
+cd Projeto-GCAH
+```
 
-- HTML e CSS
-- JavaScript
-- Git e Github
+Abra [index.html](index.html) no navegador. O projeto usa HTML, CSS e JavaScript, sem servidor ou etapa de compilação.
 
-## 🤔 GCAH
+Os dados para demonstração ficam em [script.js](script.js). Para experimentar os dois perfis, consulte `BuscarArrayLoginCoordenadores` e `BuscarArrayLogin`. O login é uma simulação no navegador. Use apenas dados fictícios.
 
-O GCAH é uma ferramenta de gestão da equipe de Cuidado e Assistência Hospitalar,
-tem por finalidade assegurar a realização das atividades e a continuidade destas, na
-Passagem de Plantão.
+- A [coordenação](SelecCoordenacao.html) consulta a [carga da equipe](CargaEquipeCord.html) e acessa a [manutenção das atividades](ManutencaoAtividades.html).
+- A [equipe de enfermagem](SelecFuncionarios.html) acessa as [atividades do profissional](AtividadeDoUsuario.html). O protótipo diferencia manhã, tarde e noite.
 
-## 👩‍🔬 Usuários
-
-O GCAH é destinado aos seguintes usuarios: Coordenador da Equipe de Enfermagem;
-Enfermeiros; Técnicos de Enfermagem e Auxiliares Técnicos de Enfermagem.
-
-
-## :memo: Licença
-
-Esse projeto está sob a licença Apache 
+[Licença Apache 2.0](LICENSE)
